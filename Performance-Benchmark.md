@@ -20,7 +20,7 @@ Portable ASP.NET Web Server - Stress Test Report
 Generated  : 2026-06-21 20:59:24
 Target URL : http://localhost:8080/
 Duration   : 10 s measured per level (warmup 3 s)
-Machine    : ZEN, 8 logical CPUs, x86 test client
+Machine    : 8 logical CPUs, x86 test client
 --------------------------------------------------------------------------------------------
 
 Per-level results (latency in milliseconds):
@@ -65,7 +65,7 @@ Portable ASP.NET Web Server - Stress Test Report
 Generated  : 2026-06-21 21:07:48
 Target URL : http://localhost:8006/
 Duration   : 10 s measured per level (warmup 3 s)
-Machine    : ZEN, 8 logical CPUs, x86 test client
+Machine    : 8 logical CPUs, x86 test client
 --------------------------------------------------------------------------------------------
 
 Per-level results (latency in milliseconds):
