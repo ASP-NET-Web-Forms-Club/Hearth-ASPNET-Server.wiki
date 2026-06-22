@@ -4,6 +4,7 @@ The source code of running this test is available at: [HearthPortableWebServer.S
 
 Target web application in the test: Un-initialized Hearth CMS (Pageless ASP.NET Web Forms CMS)
 
+* **OS:** Windows 11 Pro x64 25H2 (OS build: 26200.8655)
 * **CPU:** Intel Core i7-4770S @ 3.10GHz (Max Turbo Boost: 3.90GHz)
 * **Cores:** 4 Physical, 8 Logical Processors
 * **Cache:** L1: 256 KB | L2: 1.0 MB | L3: 8.0 MB
