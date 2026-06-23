@@ -2,7 +2,7 @@ The following stress test was run on the following computer specs:
 
 The source code of running this test is available at: [HearthPortableWebServer.StressTest](https://github.com/ASP-NET-Web-Forms-Club/Hearth-ASPNET-Server/tree/main/src/HearthPortableWebServer.StressTest)
 
-Target web application in the test: Un-initialized Hearth CMS (Pageless ASP.NET Web Forms CMS)
+Target web application in the test: Un-initialized [Hearth CMS](https://github.com/ASP-NET-Web-Forms-Club/Hearth-CMS) (Pageless ASP.NET Web Forms CMS)
 
 * **OS:** Windows 11 Pro x64 25H2 (OS build: 26200.8655)
 * **CPU:** Intel Core i7-4770S @ 3.10GHz (Max Turbo Boost: 3.90GHz)
